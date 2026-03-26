@@ -1,0 +1,153 @@
+<html>
+
+<head>
+    <title>Experiment 21</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(to right, rgb(118, 220, 231), rgb(131, 135, 182));
+
+        }
+
+        .main {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+
+        .rform {
+
+            height: 700px;
+            width: 600px;
+            padding: 40px 50px;
+            background-color: rgba(237, 227, 227, 0.292);
+            border-radius: 20px;
+            backdrop-filter: blur(1px);
+            box-shadow: 10px 10px 20px rgb(49, 113, 186);
+        }
+
+        .input-box {
+            width: 100%;
+            margin-bottom: 22px;
+        }
+
+        .input-box input,
+        .input-box select,
+        .input-box textarea {
+            width: 100%;
+            padding: 12px 5px;
+            border: none;
+            border-bottom: 1px solid #9a9a9a;
+            ;
+            color: #000;
+            outline: none;
+            background: transparent;
+        }
+
+        .gender {
+            margin: 10px 0;
+        }
+
+        .course {
+            margin: 10px 0;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+
+        }
+
+        .buttons input {
+            padding: 10px;
+            width: 45%;
+            padding: 10px;
+            border-radius: 20px;
+            border: none;
+            background-color: rgba(245, 242, 240, 0.886);
+            cursor: pointer;
+        }
+
+        .buttons input:hover {
+            color: rgb(95, 8, 23);
+
+        }
+
+
+        textarea {
+            height: 80px;
+            resize: none;
+        }
+    </style>
+</head>
+
+
+<body>
+    <center>
+        <h1>Registration Form</h1>
+    </center>
+    <div class="main">
+
+        <div class="rform">
+            <form>
+                <div class="input-box">
+                    <input type="text" placeholder="Enter your Full Name" required>
+                </div>
+
+                <div class="input-box">
+                    <input type="tel" placeholder="Enter your Phone Number" required>
+
+                </div>
+
+                <div class="input-box">
+                    <input type="date" required>
+                </div>
+
+
+
+                <div class="input-box">
+                    <select>
+                        <option>Select Department</option>
+                        <option>Computer</option>
+                        <option>Information Technology</option>
+                        <option>Electrical</option>
+                        <option>Civil</option>
+                    </select>
+                </div>
+                <div class="course">
+                    Course:
+                    <input type="checkbox"> C
+                    <input type="checkbox"> C++
+                    <input type="checkbox"> HTML
+                    <input type="checkbox"> Java
+                </div>
+                <p>Gender : </p>
+                <div class="gender">
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female
+                </div>
+
+
+
+                <div class="input-box">
+                    <textarea placeholder="Address"></textarea>
+                </div>
+                <div class="buttons">
+                    <input type="reset" value="Reset">
+                    <input type="submit" value="Register">
+                </div>
+
+            </form>
+
+
+        </div>
+    </div>
+</body>
+
+</html>
